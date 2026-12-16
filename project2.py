@@ -39,3 +39,10 @@ def check_val():
     
 check_val()  
 
+print("hh")
+#add new feature in a project and changing with new feature 
+
+def check_game():
+        print("GAME OVER !!")
+
+check_game()
