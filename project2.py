@@ -14,7 +14,7 @@ def check_val():
       num=random.randint(1,3)
       no=3
       while  no < val:
-             print("Try again ")
+             print("Enter a number between 1 and 3 !!!")
              val=int(input("Enter your choice by typeing a number btn 1 & 3 :"))
       if(val==1):
              print("You choose Rock ")
